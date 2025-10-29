@@ -1,0 +1,165 @@
+/*app.css*/
+
+/* Global Styles */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ececec;
+    color: #333;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Navbar */
+.navbar {
+    background: #1a1a1a;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: #f0f0f0;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+.navbar a.active {
+    font-weight: bold;
+    color: #ffbb33;
+}
+
+.logo {
+    color: #ffbb33;
+    margin: 0;
+    font-weight: bold;
+}
+
+/* Page container */
+.page {
+    padding: 20px;
+    background: #ffffff;
+    margin: 20px auto;
+    border-radius: 8px;
+    box-shadow: 0px 3px 8px rgba(0, 0, 0, 0.25);
+    color: #222;
+    max-width: 900px;
+    box-sizing: border-box;
+}
+
+/* Buttons */
+button {
+    background: #ff6600;
+    border: none;
+    padding: 8px 15px;
+    color: #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+button:hover {
+    background: #e65c00;
+}
+
+/* Inputs and Textareas */
+textarea,
+input {
+    width: 100%;
+    max-width: 400px;
+    padding: 8px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+    background: #fdfdfd;
+    color: #333;
+    box-sizing: border-box;
+}
+
+/* Banner Image */
+.banner {
+    width: 100%;
+    max-height: 300px;
+    border-radius: 10px;
+    margin-top: 20px;
+    object-fit: cover;
+}
+
+/* Event List */
+.event-list {
+    list-style: none;
+    padding: 0;
+}
+
+.event-list li {
+    margin: 10px 0;
+    padding: 12px;
+    background: #f5f5f5;
+    border-radius: 6px;
+    color: #222;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    transition: all 0.2s ease-in-out;
+}
+
+.event-list li:hover {
+    background: #e0e0e0;
+    transform: scale(1.02);
+}
+
+/* Book button inside event list */
+.book-btn {
+    margin-left: 15px;
+    color: #fff;
+    background: #007bff;
+    padding: 5px 10px;
+    border-radius: 4px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s ease;
+}
+
+.book-btn:hover {
+    background: #0056b3;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .navbar {
+        justify-content: center;
+    }
+
+    .navbar a {
+        margin: 5px 10px;
+    }
+
+    .page {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    textarea,
+    input {
+        max-width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .banner {
+        max-height: 200px;
+    }
+
+    button {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .book-btn {
+        padding: 6px 12px;
+        font-size: 14px;
+    }
+}
